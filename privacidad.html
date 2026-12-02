@@ -333,6 +333,7 @@ h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
         <h2>2. Finalidades del tratamiento</h2>
         <ul>
           <li>Gestionar y responder a las solicitudes de información o presupuesto enviadas a través del formulario web.</li>
+          <li>Atender las conversaciones de WhatsApp iniciadas desde el botón de esta web: responder dudas, recoger los datos básicos de contacto (nombre, empresa y email) y agendar una reunión.</li>
           <li>Proteger el formulario frente a envíos automatizados (spam y bots).</li>
           <li>En caso de convertirse en cliente, gestionar la relación contractual (comunicaciones, facturación, prestación del servicio).</li>
         </ul>
@@ -341,6 +342,7 @@ h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
         <h2>3. Base legal del tratamiento</h2>
         <ul>
           <li>Art. 6.1.b RGPD — aplicación de medidas precontractuales a petición del interesado (responder a la solicitud enviada).</li>
+          <li>Art. 6.1.b RGPD — aplicación de medidas precontractuales a petición del interesado cuando inicia una conversación por WhatsApp desde esta web (responder y agendar la reunión que solicita).</li>
           <li>Art. 6.1.f RGPD — interés legítimo en proteger el formulario y el sitio web frente a abusos (verificación anti-spam).</li>
           <li>Art. 6.1.b y 6.1.c RGPD — ejecución del contrato y cumplimiento de obligaciones legales (fiscales y contables) una vez el interesado es cliente.</li>
         </ul>
@@ -350,25 +352,32 @@ h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
         <ul>
           <li><strong>Supabase</strong> — base de datos donde se guardan las solicitudes del formulario (servidores en Reino Unido).</li>
           <li><strong>Cloudflare Turnstile</strong> — verificación anti-spam del formulario. Para comprobar que quien envía es una persona, procesa datos técnicos del navegador y la dirección IP. No se usa para publicidad.</li>
+          <li><strong>Meta Platforms (WhatsApp Business Platform)</strong> — canal por el que se envían y reciben los mensajes de WhatsApp iniciados desde esta web.</li>
+          <li><strong>Anthropic (Claude)</strong> — modelo de inteligencia artificial que redacta las respuestas del asistente de WhatsApp. Trata el contenido de la conversación solo para generar la respuesta y no lo usa para entrenar sus modelos.</li>
           <li><strong>GitHub Pages</strong> — alojamiento del sitio web. Como cualquier servidor web, registra la dirección IP de las visitas por motivos de seguridad.</li>
         </ul>
         <p>Además, para mostrar la web el navegador descarga tipografías de <strong>Google Fonts</strong> y librerías de <strong>jsDelivr</strong>, lo que implica comunicar a esos servicios la dirección IP del visitante.</p>
-        <p>El formulario no utiliza inteligencia artificial ni plataformas de automatización: los datos se guardan mediante desarrollo propio. SardIA no cede ni vende los datos a terceros.</p>
+        <p>El formulario no utiliza inteligencia artificial ni plataformas de automatización: los datos se guardan mediante desarrollo propio. Las conversaciones de WhatsApp sí las atiende en primer lugar un asistente de inteligencia artificial (ver apartado 6). SardIA no cede ni vende los datos a terceros.</p>
 
         <h2>5. Transferencias internacionales</h2>
         <p>Supabase aloja los datos en el <strong>Reino Unido</strong>, país que cuenta con una decisión de adecuación de la Comisión Europea (art. 45 RGPD). Cloudflare, GitHub y Google son empresas de EE. UU. certificadas en el <strong>Marco de Privacidad de Datos UE-EE. UU.</strong> (Data Privacy Framework), que también cuenta con decisión de adecuación, y además ofrecen Cláusulas Contractuales Tipo (art. 46 RGPD).</p>
+        <p>Meta y Anthropic pueden tratar los datos de las conversaciones de WhatsApp en EE. UU. Meta está certificada en el Marco de Privacidad de Datos UE-EE. UU., y Anthropic ofrece Cláusulas Contractuales Tipo (art. 46 RGPD).</p>
 
         <h2>6. Uso de inteligencia artificial</h2>
-        <p>SardIA no utiliza actualmente sistemas de inteligencia artificial para tratar las solicitudes recibidas a través del formulario. Si en el futuro se incorporan, se informará de forma expresa conforme al art. 50 del Reglamento (UE) de Inteligencia Artificial y se actualizará esta política.</p>
+        <p>Las conversaciones de WhatsApp iniciadas desde el botón de esta web las atiende en primer lugar un asistente de inteligencia artificial (modelo Claude, de Anthropic). El asistente se presenta como asistente virtual al inicio de la conversación, conforme al art. 50 del Reglamento (UE) de Inteligencia Artificial.</p>
+        <p>El asistente solo pide nombre, empresa y email, y propone una reunión según la agenda de SardIA. Puedes pedir hablar con una persona en cualquier momento, y el asistente pasa la conversación a una persona cuando no puede resolver algo.</p>
+        <p>Las solicitudes recibidas a través del formulario no se tratan con inteligencia artificial.</p>
 
         <h2>7. Plazo de conservación</h2>
         <ul>
           <li>Solicitudes que no derivan en relación comercial: 12 meses desde el último contacto; después se suprimen o anonimizan.</li>
+          <li>Conversaciones de WhatsApp que no derivan en relación comercial: 12 meses desde el último mensaje; después se suprimen.</li>
           <li>Datos de clientes: durante la relación contractual y, después, durante los plazos legales de prescripción (con carácter general, 4 años a efectos tributarios y hasta 6 años a efectos mercantiles).</li>
         </ul>
 
         <h2>8. Carácter de los datos solicitados</h2>
         <p>Los campos obligatorios del formulario (nombre y email) son necesarios para poder gestionar la solicitud; sin ellos no se puede atender. El resto de campos son voluntarios.</p>
+        <p>En WhatsApp, el número de teléfono y el nombre de perfil llegan con el propio mensaje. El asistente solo pide nombre, empresa y email; sin el email no podemos enviarte la invitación a la reunión.</p>
 
         <h2>9. Decisiones automatizadas</h2>
         <p>SardIA no toma decisiones basadas únicamente en tratamiento automatizado, incluida la elaboración de perfiles, que produzcan efectos jurídicos sobre el interesado o le afecten significativamente.</p>
@@ -387,7 +396,7 @@ h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
 
         <h2>14. Actualizaciones de esta política</h2>
         <p>Esta política puede actualizarse para adaptarse a novedades legislativas o cambios en el servicio. La versión vigente es siempre la publicada en este sitio web.</p>
-        <p class="updated">Última actualización: 26 de noviembre de 2026</p>
+        <p class="updated">Última actualización: 30 de noviembre de 2026</p>
       </div>
     </div>
   </section>
@@ -444,5 +453,6 @@ h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
 
 <script src="assets/scroll-fx.js" defer></script>
 <script src="assets/i18n.js" defer></script>
+<script src="assets/whatsapp.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,9 @@
+.git
+.gitignore
+.claude
+.vscode
+social
+CLAUDE.md
+sardia_contenido_web.md
+Dockerfile
+.dockerignore
