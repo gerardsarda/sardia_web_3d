@@ -130,7 +130,7 @@
       p_empresa: (data.get('empresa') || '').trim() || null,
       p_email: (data.get('email') || '').trim(),
       p_telefono: (data.get('telefono') || '').trim() || null,
-      p_sector: (data.get('sector') || '').trim() || null,
+      p_idioma: data.get('idioma') || 'es',
       p_tamano_equipo: data.get('tamano') || null,
       p_contexto: (data.get('contexto') || '').trim() || null,
       p_consentimiento: form.consentimiento.checked,
