@@ -141,6 +141,7 @@
       form.reset();
       note.hidden = true;
       showStatus('ok', t('ok'));
+      if (window.umami) window.umami.track('formulario-enviado');
     }).catch(function (err) {
       console.error('Error al enviar el lead a Supabase:', err);
       if (window.turnstile) window.turnstile.reset();

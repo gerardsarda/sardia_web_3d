@@ -58,6 +58,7 @@
 
     var a = document.createElement("a");
     a.className = "wa-btn";
+    a.setAttribute("data-umami-event", "click-whatsapp");
     a.target = "_blank";
     a.rel = "noopener";
     a.innerHTML =
