@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preguntes freqüents sobre IA i automatització — SardIA</title>
+<meta name="description" content="Els dubtes que surten en gairebé totes les primeres reunions sobre dades, IA i automatització. Resposts abans que els hagis de preguntar.">
+<link rel="icon" type="image/png" href="/assets/favicon-180.png">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SardIA">
+<link rel="canonical" href="https://sardia.es/ca/faq.html">
+<!-- hreflang:start -->
+<link rel="alternate" hreflang="es" href="https://sardia.es/faq.html">
+<link rel="alternate" hreflang="ca" href="https://sardia.es/ca/faq.html">
+<link rel="alternate" hreflang="en" href="https://sardia.es/en/faq.html">
+<link rel="alternate" hreflang="x-default" href="https://sardia.es/faq.html">
+<!-- hreflang:end -->
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SardIA">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:url" content="https://sardia.es/ca/faq.html">
+<meta property="og:title" content="Preguntes freqüents — SardIA">
+<meta property="og:description" content="Els dubtes que surten en gairebé totes les primeres reunions sobre dades, IA i automatització.">
+<meta property="og:image" content="https://sardia.es/assets/logo_nombre.png">
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Preguntes freqüents — SardIA">
+<meta name="twitter:description" content="Els dubtes que surten en gairebé totes les primeres reunions sobre dades, IA i automatització.">
+<meta name="twitter:image" content="https://sardia.es/assets/logo_nombre.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style id="sardia-css">
+/* ============================================================
+   SardIA — sistema de diseño
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body,h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+
+:root{
+  --bg:#061523;
+  --bg-2:#0A2033;
+  --surface:rgba(150,196,226,.055);
+  --surface-2:rgba(150,196,226,.09);
+  --line:rgba(150,196,226,.16);
+  --line-strong:rgba(150,196,226,.32);
+  --text:#E8F1F7;
+  --text-dim:rgba(232,241,247,.66);
+  --text-faint:rgba(232,241,247,.42);
+  --cyan:#2ED3F2;
+  --cyan-deep:#12A8C8;
+  --amber:#F0B44E;
+  --volt:#E4FD12;
+  --r-sm:4px;
+  --r:12px;
+  --r-lg:20px;
+  --pill:999px;
+  --wrap:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --header-h:72px;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Schibsted Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+
+h1,h2,h3,h4{font-weight:500;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(1.95rem,3.8vw,2.75rem);letter-spacing:-.018em}
+h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
+.lead{font-size:clamp(1.0625rem,1.55vw,1.28rem);line-height:1.55;color:var(--text-dim)}
+
+.eyebrow{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:.75rem;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--cyan);
+  display:inline-flex;align-items:center;gap:.6em;
+}
+.eyebrow::before{content:"";width:20px;height:1px;background:currentColor;opacity:.6}
+.eyebrow--volt{color:var(--volt)}
+
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:24px}
+.section{padding:clamp(72px,9vw,124px) 0;position:relative}
+.section-head{max-width:660px;margin-bottom:clamp(40px,5vw,64px)}
+.section-head h2{margin-top:18px}
+.section-head .lead{margin-top:18px}
+
+.divider{height:1px;background:var(--line);border:0;margin:0}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  height:48px;padding:0 24px;border-radius:var(--pill);border:1px solid transparent;
+  font-size:.9688rem;font-weight:500;letter-spacing:-.005em;white-space:nowrap;cursor:pointer;
+  transition:transform 160ms var(--ease-out),background .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease),color .2s var(--ease);
+}
+.btn--primary{background:var(--volt);color:#04212C;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 1px 2px rgba(0,0,0,.35)}
+.btn--ghost{background:var(--surface-2);color:var(--text);border-color:var(--line)}
+@media (hover:hover) and (pointer:fine){
+  .btn--primary:hover{background:#F3FF5C;transform:translateY(-1px);box-shadow:0 10px 30px -12px rgba(228,253,18,.7)}
+  .btn--ghost:hover{background:rgba(150,196,226,.16);border-color:var(--line-strong);transform:translateY(-1px)}
+}
+.btn:active,.burger:active{transform:translateY(0) scale(.97);transition-duration:100ms}
+.btn--primary:active{box-shadow:0 0 0 0 rgba(228,253,18,0)}
+.btn:focus-visible,.burger:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.btn--sm{height:40px;padding:0 18px;font-size:.9063rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+.header{
+  position:sticky;top:0;z-index:50;height:var(--header-h);
+  background:rgba(6,21,35,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.header__inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;flex-shrink:0}
+.brand img{height:46px;width:auto}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:8px 14px;border-radius:var(--pill);font-size:.9375rem;color:var(--text-dim);
+  transition:color .2s var(--ease),background .2s var(--ease);
+}
+.nav a:hover{color:var(--text);background:var(--surface)}
+.nav a[aria-current="page"]{color:var(--text);background:var(--surface-2)}
+.header__cta{display:flex;align-items:center;gap:10px}
+.burger{
+  display:none;width:42px;height:42px;align-items:center;justify-content:center;
+  background:var(--surface-2);border:1px solid var(--line);border-radius:var(--pill);cursor:pointer;
+}
+.burger svg{width:18px;height:18px}
+.mobile-nav{display:none;position:fixed;top:var(--header-h);left:0;right:0;z-index:49;max-height:calc(100vh - var(--header-h));max-height:calc(100dvh - var(--header-h));overflow-y:auto;overscroll-behavior:contain;border-bottom:1px solid var(--line);background:var(--bg-2);box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+.mobile-nav.is-open{display:block}
+.mobile-nav ul{padding:12px 0 20px}
+.mobile-nav a{display:block;padding:13px 0;font-size:1.0625rem;border-bottom:1px solid var(--line)}
+.mobile-nav .btn{display:flex;margin-top:18px;width:100%;border-bottom:0;padding:0 24px}
+
+.page-hero{
+  padding:clamp(64px,9vw,112px) 0 clamp(48px,6vw,72px);
+  border-bottom:1px solid var(--line);position:relative;isolation:isolate;overflow:hidden;
+}
+.page-hero::before{
+  content:"";position:absolute;z-index:1;top:-260px;left:50%;transform:translateX(-50%);
+  width:min(1000px,120vw);height:620px;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(46,211,242,.13),transparent 66%);
+}
+.page-hero .wrap{position:relative;z-index:2}
+.page-hero h1{margin-top:20px;font-size:clamp(2.25rem,4.8vw,3.4rem)}
+.page-hero .lead{margin-top:20px;max-width:62ch}
+
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:24px 48px 24px 0;position:relative;
+  font-size:1.125rem;font-weight:500;letter-spacing:-.012em;
+  transition:color .2s var(--ease);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--cyan)}
+.faq summary::after{
+  content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;
+  border-right:1.5px solid var(--cyan);border-bottom:1.5px solid var(--cyan);
+  transform:translateY(-70%) rotate(45deg);transition:transform .3s var(--ease);
+}
+.faq details[open] summary::after{transform:translateY(-25%) rotate(-135deg)}
+.faq p{padding:0 40px 26px 0;color:var(--text-dim);max-width:70ch}
+
+.cta{
+  border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(40px,6vw,72px);
+  background:
+    radial-gradient(ellipse at 20% 0%,rgba(46,211,242,.14),transparent 58%),
+    radial-gradient(ellipse at 90% 100%,rgba(240,180,78,.09),transparent 55%),
+    var(--bg-2);
+  text-align:center;position:relative;overflow:hidden;isolation:isolate;
+}
+.cta__body{position:relative;z-index:2}
+.cta h2{max-width:20ch;margin-inline:auto}
+.cta .lead{max-width:52ch;margin:20px auto 0}
+.cta .btn-row{justify-content:center;margin-top:34px}
+
+/* CTA compacto con fondo marino */
+.cta{
+  padding:clamp(26px,3.6vw,40px) clamp(22px,4vw,48px);
+  background:
+    radial-gradient(circle at 12% 78%,rgba(120,220,255,.16) 0 3px,transparent 4px),
+    radial-gradient(circle at 18% 62%,rgba(120,220,255,.12) 0 2px,transparent 3px),
+    radial-gradient(circle at 86% 70%,rgba(120,220,255,.14) 0 4px,transparent 5px),
+    radial-gradient(circle at 80% 48%,rgba(120,220,255,.1) 0 2px,transparent 3px),
+    radial-gradient(circle at 93% 30%,rgba(120,220,255,.1) 0 3px,transparent 4px),
+    linear-gradient(105deg,transparent 28%,rgba(46,211,242,.07) 36%,transparent 46%),
+    linear-gradient(80deg,transparent 52%,rgba(46,211,242,.06) 60%,transparent 70%),
+    radial-gradient(ellipse at 50% -10%,rgba(46,211,242,.22),transparent 60%),
+    linear-gradient(180deg,#0B3552 0%,#08243C 55%,#041525 100%);
+}
+.cta__mark{display:block;margin-inline:auto}
+.cta__mark--mascot{width:clamp(96px,11vw,128px);margin-bottom:6px;filter:drop-shadow(0 14px 28px rgba(46,211,242,.3))}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.8rem);max-width:26ch}
+.cta .lead{font-size:.9375rem;max-width:60ch;margin-top:12px}
+.cta .btn-row{margin-top:22px}
+/* CTA en fila: mascota | texto | botones */
+.cta{text-align:left}
+.cta__body{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;
+  grid-template-areas:"mark title btns" "mark lead btns";
+  column-gap:clamp(18px,3vw,36px);align-items:center;
+}
+.cta__mark--mascot{grid-area:mark;width:clamp(84px,9vw,112px);margin:0}
+.cta h2{grid-area:title;max-width:none;margin:0;align-self:end}
+.cta .lead{grid-area:lead;max-width:62ch;margin:8px 0 0;align-self:start}
+.cta .btn-row{grid-area:btns;margin:0;justify-content:flex-end;flex-wrap:wrap}
+@media (max-width:900px){
+  .cta{text-align:center}
+  .cta__body{grid-template-columns:1fr;grid-template-areas:"mark" "title" "lead" "btns";row-gap:6px;justify-items:center}
+  .cta__mark--mascot{margin:0 auto 4px}
+  .cta .lead{margin-inline:auto}
+  .cta .btn-row{justify-content:center;margin-top:16px}
+}
+
+.footer{border-top:1px solid var(--line);padding:clamp(56px,7vw,80px) 0 36px;background:var(--bg)}
+.footer__top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:48px}
+.footer__brand img{height:36px;margin-bottom:20px}
+.footer__brand p{color:var(--text-dim);font-size:.9375rem;max-width:38ch}
+.footer h4{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.6875rem;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);margin-bottom:18px;
+}
+.footer li{margin-bottom:11px}
+.footer li a{font-size:.9375rem;color:var(--text-dim);transition:color .2s var(--ease)}
+.footer li a:hover{color:var(--cyan)}
+.footer__bottom{
+  margin-top:56px;padding-top:24px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
+  font-size:.8125rem;color:var(--text-faint);
+}
+
+@media (max-width:960px){
+  .footer__top{grid-template-columns:1fr 1fr;gap:40px}
+  .footer__brand{grid-column:1/-1}
+}
+@media (max-width:860px){
+  .nav,.header__cta .btn{display:none}
+  .burger{display:flex}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  .footer__top{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+<link rel="stylesheet" href="/assets/scroll-fx.css">
+<script>if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('sfx-ready')}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": "https://sardia.es/ca/faq.html#faq",
+      "url": "https://sardia.es/ca/faq.html",
+      "name": "Preguntes freqüents — SardIA",
+      "description": "Els dubtes que surten en gairebé totes les primeres reunions sobre dades, IA i automatització.",
+      "inLanguage": "ca-ES",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://sardia.es/ca/",
+        "name": "SardIA"
+      },
+      "dateModified": "2026-12-07",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Això no és massa car per a una empresa com la meva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hi ha quota fixa ni contracte llarg. Acotem un procés, et donem un preu tancat per escrit i decideixes tu si hi ha un segon pas. Si el número no encaixa, ajustem l'abast, no la qualitat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Si automatitzo, què passa amb el meu equip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Res, tret de les tasques mecàniques. En els equips amb què treballem gairebé mai sobra gent: sobren hores ficades en feina repetitiva. Aquestes hores són les que alliberem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "No tinc coneixements tècnics, és un problema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Si ho vols, t'expliquem el procés pas a pas —què entra, què surt i què passa si alguna cosa falla— sense tecnicismes. Ho deixem documentat perquè el teu equip ho mantingui sense dependre de nosaltres, i oferim formació tant per a equips com individual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I si ja ho portem amb fulls de càlcul?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Moltes vegades els fulls de càlcul són una gran eina, i si et funcionen t'ho diem sense embuts. Però també es poden automatitzar: connectar-los amb les teves altres eines perquè s'actualitzin sols, sense copiar i enganxar. Així, la persona que avui pica dades a mà pot dedicar-se a alguna cosa més productiva: revisar i decidir, que és on més valor aporta. El que solem plantejar junts és què passa quan creix el volum o quan la persona que els manté se'n va de vacances."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "On acaben les meves dades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A la infraestructura que acordem amb tu, i enlloc més: no s'utilitzen per entrenar models externs. Abans de moure una sola dada et mostrem el recorregut complet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I si al final no funciona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pares aquí, sense cost afegit. Per això el primer pas és petit: res d'infraestructura enorme ni compromís a anys. És la manera que hem trobat perquè provar surti barat."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://sardia.es/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Preguntes freqüents",
+          "item": "https://sardia.es/ca/faq.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/type.css">
+  <!-- Analitica sin cookies (Umami autoalojado en el VPS de SardIA) -->
+  <script defer src="https://datos.sardia.es/script.js" data-website-id="4bad1c82-89f0-453d-bab6-27a1ff717719" data-domains="sardia.es"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html" aria-label="SardIA — inici">
+      <img src="/assets/logo6_hor.png" alt="SardIA">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">Inici</a>
+      <a href="servicios.html">Serveis</a>
+      <a href="nosotros.html">Nosaltres</a>
+      <a href="contacto.html">Contacte</a>
+    </nav>
+    <div class="header__cta">
+      <a class="btn btn--primary btn--sm" href="contacto.html">Reserva una trucada</a>
+      <button class="burger" type="button" aria-label="Obrir menú" aria-expanded="false" data-menu-toggle>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" data-menu-panel>
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">Inici</a></li>
+      <li><a href="servicios.html">Serveis</a></li>
+      <li><a href="nosotros.html">Nosaltres</a></li>
+      <li><a href="contacto.html">Contacte</a></li>
+    </ul>
+    <a class="btn btn--primary" href="contacto.html">Reserva una trucada</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow eyebrow--volt">Preguntes freqüents</span>
+      <h1>Els dubtes raonables</h1>
+      <p class="lead">Les que surten en gairebé totes les primeres reunions. Millor respondre-les abans que les hagis de demanar.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="faq" style="max-width:780px">
+        <details open>
+          <summary>Això no és massa car per a una empresa com la meva?</summary>
+          <p>No hi ha quota fixa ni contracte llarg. Acotem un procés, et donem un preu tancat per escrit i decideixes tu si hi ha un segon pas. Si el número no encaixa, ajustem l'abast, no la qualitat.</p>
+        </details>
+        <details>
+          <summary>Si automatitzo, què passa amb el meu equip?</summary>
+          <p>Res, tret de les tasques mecàniques. En els equips amb què treballem gairebé mai sobra gent: sobren hores ficades en feina repetitiva. Aquestes hores són les que alliberem.</p>
+        </details>
+        <details>
+          <summary>No tinc coneixements tècnics, és un problema?</summary>
+          <p>No. Si ho vols, t'expliquem el procés pas a pas —què entra, què surt i què passa si alguna cosa falla— sense tecnicismes. Ho deixem documentat perquè el teu equip ho mantingui sense dependre de nosaltres, i oferim formació tant per a equips com individual.</p>
+        </details>
+        <details>
+          <summary>I si ja ho portem amb fulls de càlcul?</summary>
+          <p>Moltes vegades els fulls de càlcul són una gran eina, i si et funcionen t'ho diem sense embuts. Però també es poden automatitzar: connectar-los amb les teves altres eines perquè s'actualitzin sols, sense copiar i enganxar. Així, la persona que avui pica dades a mà pot dedicar-se a alguna cosa més productiva: revisar i decidir, que és on més valor aporta. El que solem plantejar junts és què passa quan creix el volum o quan la persona que els manté se'n va de vacances.</p>
+        </details>
+        <details>
+          <summary>On acaben les meves dades?</summary>
+          <p>A la infraestructura que acordem amb tu, i enlloc més: no s'utilitzen per entrenar models externs. Abans de moure una sola dada et mostrem el recorregut complet.</p>
+        </details>
+        <details>
+          <summary>I si al final no funciona?</summary>
+          <p>Pares aquí, sense cost afegit. Per això el primer pas és petit: res d'infraestructura enorme ni compromís a anys. És la manera que hem trobat perquè provar surti barat.</p>
+        </details>
+        <details>
+          <summary>Formeu l'equip o només instal·leu la solució?</summary>
+          <p>Totes dues coses són un servei i es poden contractar per separat. De vegades una implementació no n'hi ha prou: l'equip necessita formació per saber usar-la i treure'n profit. Per això oferim formació, per a equips o individual, i deixem documentació clara perquè tot continuï funcionant quan no hi siguem.</p>
+        </details>
+        <details>
+          <summary>Amb quines eines treballeu?</summary>
+          <p>Models segurs d'Anthropic o Google, automatitzacions amb agents IA, n8n i Claude. Power BI per a les dades. Les bases de dades es guarden de forma segura i tot funciona en un servidor VPS. Sempre triem el que ja encaixa en la vostra manera de treballar, no el que ens resulta més còmode a nosaltres.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <div class="cta__body">
+          <img class="cta__mark cta__mark--mascot" src="/assets/mascota.png" alt="Mascota de SardIA, una manta ratlla">
+          <h2>Queda algun dubte?</h2>
+          <p class="lead">Explica'ns el teu cas en una trucada de 20 minuts. Sense compromís i sense presentacions de 40 diapositives.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="contacto.html">Reserva una trucada</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="/assets/logo6_hor.png" alt="SardIA">
+        <p>Consultoria de dades i intel·ligència artificial. Domina els nous corrents: impulsa el teu negoci cap a la modernitat</p>
+      </div>
+      <div>
+        <h4>Serveis</h4>
+        <ul>
+          <li><a href="servicios.html#auditoria">Auditoria de processos</a></li>
+          <li><a href="servicios.html#automatizacion">Automatització de processos</a></li>
+          <li><a href="servicios.html#datos">Dades i quadres de comandament</a></li>
+          <li><a href="servicios.html#crm">CRM i ERP automatitzats</a></li>
+          <li><a href="servicios.html#formacion">Formació</a></li>
+          <li><a href="servicios.html#ml">Predicció de negoci</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sard<span style="color:var(--volt)">IA</span></h4>
+        <ul>
+          <li><a href="nosotros.html">Nosaltres</a></li>
+          <li><a href="faq.html" aria-current="page">Preguntes freqüents</a></li>
+          <li><a href="contacto.html">Contacte</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 SardIA. Tots els drets reservats.</span>
+      <span class="footer__legal"><a href="aviso-legal.html">Avís legal</a> · <a href="privacidad.html">Política de privacitat</a></span>
+      <span>Dades, automatització i intel·ligència artificial</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.querySelector('[data-menu-toggle]');
+  var panel = document.querySelector('[data-menu-panel]');
+  if(!btn || !panel) return;
+  btn.addEventListener('click', function(){
+    var open = panel.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Tancar menú' : 'Obrir menú');
+  });
+})();
+</script>
+
+<script src="/assets/scroll-fx.js" defer></script>
+<script src="/assets/i18n.js" defer></script>
+<script src="/assets/whatsapp.js" defer></script>
+</body>
+</html>

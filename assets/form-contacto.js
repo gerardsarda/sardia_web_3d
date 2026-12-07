@@ -24,9 +24,8 @@
       en: 'I\'m interested in: {s} (quiz result). '
     };
     if (!key || !names[key] || !ta || ta.value) return;
-    var l;
-    try { l = localStorage.getItem('sardia_lang'); } catch (e) {}
-    if (!tpl[l]) l = 'ca';
+    var l = (document.documentElement.getAttribute('lang') || 'es').slice(0, 2).toLowerCase();
+    if (!tpl[l]) l = 'es';
     ta.value = tpl[l].replace('{s}', names[key][l]);
   })();
 

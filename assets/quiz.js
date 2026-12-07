@@ -118,10 +118,8 @@
   var step = 0, picks = [], lastFocus = null, advanceT = null;
 
   function lang() {
-    var l;
-    try { l = localStorage.getItem("sardia_lang"); } catch (e) {}
-    if (!l) l = document.documentElement.getAttribute("lang") || "ca";
-    return UI[l] ? l : "ca";
+    var l = (document.documentElement.getAttribute("lang") || "es").slice(0, 2).toLowerCase();
+    return UI[l] ? l : "es";
   }
 
   function el(tag, cls, txt) {

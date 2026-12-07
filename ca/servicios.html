@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serveis d'automatització, dades i IA — SardIA</title>
+<meta name="description" content="Auditoria de processos, automatització de processos, quadres de comandament, CRM i ERP a mida, formació, models de predicció i creació de pàgines web amb SEO i AEO.">
+<link rel="icon" type="image/png" href="/assets/favicon-180.png">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SardIA">
+<link rel="canonical" href="https://sardia.es/ca/servicios.html">
+<!-- hreflang:start -->
+<link rel="alternate" hreflang="es" href="https://sardia.es/servicios.html">
+<link rel="alternate" hreflang="ca" href="https://sardia.es/ca/servicios.html">
+<link rel="alternate" hreflang="en" href="https://sardia.es/en/servicios.html">
+<link rel="alternate" hreflang="x-default" href="https://sardia.es/servicios.html">
+<!-- hreflang:end -->
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SardIA">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:url" content="https://sardia.es/ca/servicios.html">
+<meta property="og:title" content="Serveis — SardIA">
+<meta property="og:description" content="Del diagnòstic inicial a l&#x27;arquitectura completa, pas a pas i sense salts.">
+<!-- OG image: para compartir en redes, sustituir por una imagen 1200×630px (/assets/og-image.jpg) -->
+<meta property="og:image" content="https://sardia.es/assets/logo_nombre.png">
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Serveis — SardIA">
+<meta name="twitter:description" content="Del diagnòstic inicial a l&#x27;arquitectura completa, pas a pas i sense salts.">
+<meta name="twitter:image" content="https://sardia.es/assets/logo_nombre.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style id="sardia-css">
+/* ============================================================
+   SardIA — sistema de diseño
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body,h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit;color:inherit}
+
+:root{
+  --bg:#061523;
+  --bg-2:#0A2033;
+  --surface:rgba(150,196,226,.055);
+  --surface-2:rgba(150,196,226,.09);
+  --line:rgba(150,196,226,.16);
+  --line-strong:rgba(150,196,226,.32);
+  --text:#E8F1F7;
+  --text-dim:rgba(232,241,247,.66);
+  --text-faint:rgba(232,241,247,.42);
+  --cyan:#2ED3F2;
+  --cyan-deep:#12A8C8;
+  --amber:#F0B44E;
+  --volt:#E4FD12;
+  --r-sm:4px;
+  --r:12px;
+  --r-lg:20px;
+  --pill:999px;
+  --wrap:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --header-h:72px;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Schibsted Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+
+/* ---------- tipografía ---------- */
+h1,h2,h3,h4{font-weight:500;line-height:1.08;letter-spacing:-.02em}
+.display{font-size:clamp(2.35rem,5.2vw,3.6rem)}
+.display__alt{display:block;margin-top:.2em;color:var(--cyan);font-size:.7em;letter-spacing:-.015em}
+h2{font-size:clamp(1.95rem,3.8vw,2.75rem);letter-spacing:-.018em}
+h3{font-size:1.3125rem;letter-spacing:-.012em;line-height:1.25}
+.lead{font-size:clamp(1.0625rem,1.55vw,1.28rem);line-height:1.55;color:var(--text-dim)}
+.muted{color:var(--text-dim)}
+.faint{color:var(--text-faint)}
+.small{font-size:.9375rem;line-height:1.55}
+
+.eyebrow{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:.75rem;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--cyan);
+  display:inline-flex;align-items:center;gap:.6em;
+}
+.eyebrow::before{
+  content:"";width:20px;height:1px;background:currentColor;opacity:.6;
+}
+.eyebrow--plain::before{display:none}
+.eyebrow--volt{color:var(--volt)}
+
+/* ---------- layout ---------- */
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:24px}
+.section{padding:clamp(72px,9vw,124px) 0;position:relative}
+.section--tight{padding:clamp(56px,6vw,84px) 0}
+.section-head{max-width:660px;margin-bottom:clamp(40px,5vw,64px)}
+.section-head h2{margin-top:18px}
+.section-head .lead{margin-top:18px}
+.section-head--center{margin-inline:auto;text-align:center}
+.section-head--center .eyebrow::before{display:none}
+
+.grid{display:grid;gap:20px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.divider{height:1px;background:var(--line);border:0;margin:0}
+
+/* fondo con halo suave */
+.glow{position:relative;isolation:isolate}
+.glow::before{
+  content:"";position:absolute;inset:auto 0 auto 50%;transform:translateX(-50%);
+  top:-160px;width:min(900px,110vw);height:520px;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(46,211,242,.11),transparent 65%);
+}
+
+/* ---------- botones ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  height:48px;padding:0 24px;border-radius:var(--pill);border:1px solid transparent;
+  font-size:.9688rem;font-weight:500;letter-spacing:-.005em;white-space:nowrap;cursor:pointer;
+  transition:transform 160ms var(--ease-out),background .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease),color .2s var(--ease);
+}
+.btn--primary{background:var(--volt);color:#04212C;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 1px 2px rgba(0,0,0,.35)}
+.btn--ghost{background:var(--surface-2);color:var(--text);border-color:var(--line)}
+@media (hover:hover) and (pointer:fine){
+  .btn--primary:hover{background:#F3FF5C;transform:translateY(-1px);box-shadow:0 10px 30px -12px rgba(228,253,18,.7)}
+  .btn--ghost:hover{background:rgba(150,196,226,.16);border-color:var(--line-strong);transform:translateY(-1px)}
+}
+.btn:active,.burger:active{transform:translateY(0) scale(.97);transition-duration:100ms}
+.btn--primary:active{box-shadow:0 0 0 0 rgba(228,253,18,0)}
+.btn:focus-visible,.burger:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.btn--sm{height:40px;padding:0 18px;font-size:.9063rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+.link-arrow{
+  display:inline-flex;align-items:center;gap:.45em;color:var(--cyan);
+  font-size:.9375rem;font-weight:500;transition:gap .25s var(--ease)
+}
+.link-arrow:hover{gap:.8em}
+.link-arrow svg{width:14px;height:14px}
+
+/* ---------- header ---------- */
+.header{
+  position:sticky;top:0;z-index:50;height:var(--header-h);
+  background:rgba(6,21,35,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.header__inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;flex-shrink:0}
+.brand img{height:46px;width:auto}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:8px 14px;border-radius:var(--pill);font-size:.9375rem;color:var(--text-dim);
+  transition:color .2s var(--ease),background .2s var(--ease);
+}
+.nav a:hover{color:var(--text);background:var(--surface)}
+.nav a[aria-current="page"]{color:var(--text);background:var(--surface-2)}
+.header__cta{display:flex;align-items:center;gap:10px}
+.burger{
+  display:none;width:42px;height:42px;align-items:center;justify-content:center;
+  background:var(--surface-2);border:1px solid var(--line);border-radius:var(--pill);cursor:pointer;
+}
+.burger svg{width:18px;height:18px}
+.mobile-nav{display:none;position:fixed;top:var(--header-h);left:0;right:0;z-index:49;max-height:calc(100vh - var(--header-h));max-height:calc(100dvh - var(--header-h));overflow-y:auto;overscroll-behavior:contain;border-bottom:1px solid var(--line);background:var(--bg-2);box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+.mobile-nav.is-open{display:block}
+.mobile-nav ul{padding:12px 0 20px}
+.mobile-nav a{display:block;padding:13px 0;font-size:1.0625rem;border-bottom:1px solid var(--line)}
+.mobile-nav .btn{display:flex;margin-top:18px;width:100%;border-bottom:0;padding:0 24px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;
+  overflow:hidden;background:#04121C;
+}
+.hero__video{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;
+}
+.hero__scrim{
+  position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(180deg,rgba(4,18,28,.72) 0%,rgba(4,18,28,.42) 34%,rgba(6,21,35,.86) 82%,var(--bg) 100%),
+    linear-gradient(90deg,rgba(4,18,28,.68) 0%,rgba(4,18,28,.12) 62%);
+}
+.hero__inner{position:relative;z-index:2;width:100%;padding-block:clamp(72px,11vw,132px)}
+.hero__content{max-width:760px}
+.hero h1{margin-top:22px}
+.hero .lead{margin-top:26px;max-width:600px;color:rgba(232,241,247,.8)}
+.hero .btn-row{margin-top:36px}
+.hero__meta{
+  margin-top:44px;padding-top:22px;border-top:1px solid rgba(150,196,226,.18);
+  display:flex;flex-wrap:wrap;gap:28px;
+}
+.hero__meta span{font-size:.875rem;color:var(--text-faint)}
+.hero__meta b{display:block;font-weight:500;font-size:1.0625rem;color:var(--text);letter-spacing:-.01em}
+
+/* ---------- cabecera de página interior ---------- */
+.page-hero{
+  padding:clamp(64px,9vw,112px) 0 clamp(48px,6vw,72px);
+  border-bottom:1px solid var(--line);position:relative;isolation:isolate;overflow:hidden;
+}
+.page-hero::before{
+  content:"";position:absolute;z-index:1;top:-260px;left:50%;transform:translateX(-50%);
+  width:min(1000px,120vw);height:620px;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(46,211,242,.13),transparent 66%);
+}
+.page-hero .wrap{position:relative;z-index:2}
+.page-hero h1{margin-top:20px;font-size:clamp(2.25rem,4.8vw,3.4rem)}
+.page-hero .lead{margin-top:20px;max-width:62ch}
+
+/* ---------- tarjetas ---------- */
+.card{
+  display:flex;flex-direction:column;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:28px;transition:background .28s var(--ease),border-color .28s var(--ease),transform .28s var(--ease);
+}
+.card--link:hover{background:var(--surface-2);border-color:var(--line-strong);transform:translateY(-3px)}
+.card h3{margin-bottom:10px}
+.card p{color:var(--text-dim);font-size:.9688rem}
+.card__icon{
+  width:42px;height:42px;border-radius:var(--r-sm);margin-bottom:20px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(46,211,242,.1);border:1px solid rgba(46,211,242,.22);color:var(--cyan);
+}
+.card__icon svg{width:20px;height:20px}
+
+/* tarjeta numerada (proceso) */
+.step{position:relative;padding-top:26px;border-top:1px solid var(--line)}
+.step__n{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.75rem;font-weight:500;
+  letter-spacing:.14em;color:var(--cyan);margin-bottom:16px;display:block;
+}
+.step h3{margin-bottom:10px}
+.step p{color:var(--text-dim);font-size:.9688rem}
+
+/* ---------- valores ---------- */
+.value{display:flex;gap:18px;align-items:flex-start}
+.value__dot{
+  flex-shrink:0;width:30px;height:30px;border-radius:var(--pill);margin-top:2px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(46,211,242,.1);border:1px solid rgba(46,211,242,.25);color:var(--cyan);
+}
+.value__dot svg{width:14px;height:14px}
+.value h3{font-size:1.125rem;margin-bottom:8px}
+.value p{color:var(--text-dim);font-size:.9688rem}
+
+/* ---------- rejilla destacada ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.stat{background:var(--bg);padding:32px 26px}
+.stat b{display:block;font-size:clamp(2.1rem,3.6vw,2.9rem);font-weight:500;letter-spacing:-.03em;line-height:1;color:var(--text)}
+.stat span{display:block;margin-top:12px;font-size:.9063rem;color:var(--text-dim)}
+.stats--text .stat b{font-size:1.1875rem;letter-spacing:-.015em;line-height:1.25;color:var(--cyan)}
+.stats--text .stat span{margin-top:10px;font-size:.875rem;line-height:1.5}
+
+/* ---------- listas de características ---------- */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 32px;margin-top:32px}
+.feature-list li{
+  display:flex;gap:12px;align-items:flex-start;font-size:.9688rem;color:var(--text-dim);
+  padding-bottom:14px;border-bottom:1px solid var(--line);
+}
+.feature-list svg{width:15px;height:15px;color:var(--volt);flex-shrink:0;margin-top:5px}
+.feature-list b{font-weight:500;color:var(--text)}
+.feature-list--single{grid-template-columns:1fr}
+
+/* ---------- imágenes ---------- */
+.media{
+  border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;
+  background:var(--bg-2);position:relative;line-height:0;
+}
+.media img,.media video{width:100%;height:100%;object-fit:cover}
+.media--ratio{aspect-ratio:16/10}
+.media--tall{aspect-ratio:4/3}
+.media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,21,35,0) 40%,rgba(6,21,35,.62));
+}
+.media--plain::after{display:none}
+.media__caption{
+  position:absolute;left:22px;right:22px;bottom:18px;z-index:2;line-height:1.45;
+  font-size:.8125rem;color:rgba(232,241,247,.82);
+}
+
+/* fondo fotográfico desenfocado */
+.bg-photo{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg-photo img{width:100%;height:100%;object-fit:cover;filter:blur(18px) saturate(1.2);transform:scale(1.16)}
+.bg-photo::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(6,21,35,.84),rgba(6,21,35,.93));
+}
+.bg-photo--soft::after{background:linear-gradient(180deg,rgba(6,21,35,.9),rgba(6,21,35,.96))}
+
+/* ---------- bloques partidos ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,72px);align-items:center}
+.split--wide-media{grid-template-columns:1.1fr .9fr}
+.split h2{margin-top:18px}
+.split p{color:var(--text-dim);margin-top:18px;max-width:56ch}
+.split .btn-row{margin-top:28px}
+
+/* ---------- muro de logotipos ---------- */
+.logo-wall{
+  display:grid;grid-template-columns:repeat(6,1fr);gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+}
+.logo-wall__item{
+  background:var(--bg);padding:26px 14px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:14px;min-height:126px;color:var(--text-dim);
+  transition:background .28s var(--ease),color .28s var(--ease);
+}
+.logo-wall__item:hover{background:var(--surface-2);color:var(--volt)}
+.logo-wall__mark{
+  width:28px;height:28px;background:currentColor;flex-shrink:0;
+  -webkit-mask:var(--i) no-repeat center/contain;mask:var(--i) no-repeat center/contain;
+}
+.logo-wall__item span{font-size:.8125rem;letter-spacing:-.005em;text-align:center;line-height:1.3}
+
+/* ---------- FAQ ---------- */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:24px 48px 24px 0;position:relative;
+  font-size:1.125rem;font-weight:500;letter-spacing:-.012em;
+  transition:color .2s var(--ease);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--cyan)}
+.faq summary::after{
+  content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;
+  border-right:1.5px solid var(--cyan);border-bottom:1.5px solid var(--cyan);
+  transform:translateY(-70%) rotate(45deg);transition:transform .3s var(--ease);
+}
+.faq details[open] summary::after{transform:translateY(-25%) rotate(-135deg)}
+.faq p{padding:0 40px 26px 0;color:var(--text-dim);max-width:70ch}
+
+/* ---------- nota lateral ---------- */
+.note{
+  margin-top:20px;padding:16px 20px;border-left:2px solid var(--cyan);
+  background:var(--surface);border-radius:0 var(--r-sm) var(--r-sm) 0;
+  font-size:.9063rem;color:var(--text-dim);
+}
+.note b{color:var(--text);font-weight:500}
+
+/* ---------- recorrido ---------- */
+.funnel{display:grid;gap:20px}
+.funnel__item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:start;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:30px 32px;transition:border-color .28s var(--ease),background .28s var(--ease);
+}
+.funnel__item:hover{border-color:var(--line-strong);background:var(--surface-2)}
+.funnel__n{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.75rem;font-weight:500;
+  letter-spacing:.14em;color:var(--volt);padding-top:6px;white-space:nowrap;
+}
+.funnel__item h3{margin-bottom:10px}
+.funnel__item p{color:var(--text-dim);font-size:.9688rem;max-width:66ch}
+.funnel__badge{font-size:.8125rem;color:var(--text-faint);white-space:nowrap;padding-top:6px}
+
+/* ---------- recorrido: tarjetas que se apilan ---------- */
+.stack{display:block}
+.stack__item{
+  position:sticky;
+  top:calc(var(--header-h) + 22px + var(--i,0) * 16px);
+  padding-bottom:22px;
+}
+.stack__card{
+  position:relative;isolation:isolate;overflow:hidden;
+  border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(28px,3.6vw,46px) clamp(24px,3.6vw,48px);
+  background:
+    radial-gradient(ellipse at 88% -10%,rgba(46,211,242,.13),transparent 60%),
+    radial-gradient(ellipse at 5% 110%,rgba(240,180,78,.06),transparent 55%),
+    var(--bg-2);
+  box-shadow:0 -22px 56px -30px rgba(0,0,0,.95);
+  transition:border-color .28s var(--ease);
+}
+.stack__item:hover .stack__card{border-color:var(--line-strong)}
+.stack__ghost{
+  position:absolute;z-index:-1;pointer-events:none;
+  right:clamp(14px,2.6vw,38px);top:-.16em;
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:clamp(5.5rem,13vw,10.5rem);font-weight:600;line-height:1;
+  letter-spacing:-.06em;color:rgba(150,196,226,.055);
+}
+.stack__head{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;margin-bottom:16px;
+}
+.stack__head .funnel__n,
+.stack__head .funnel__badge{padding-top:0}
+.stack__card h3{font-size:clamp(1.45rem,2.6vw,2rem);margin-bottom:14px}
+.stack__card p{color:var(--text-dim);max-width:62ch;font-size:1.0313rem}
+
+/* ---------- catálogo: cabecera a dos columnas ---------- */
+.svc-intro{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);
+  gap:clamp(24px,4vw,60px);align-items:end;
+  margin-bottom:clamp(32px,4vw,52px);
+}
+.svc-intro h2{margin-top:18px}
+.svc-intro .lead{padding-bottom:6px}
+
+/* ---------- catálogo: pestañas ---------- */
+.svc-tabs__bar{
+  display:flex;gap:4px;padding:5px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--pill);
+  overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  margin-bottom:clamp(22px,3vw,34px);
+}
+.svc-tabs__bar::-webkit-scrollbar{display:none}
+.svc-tabs__btn{
+  flex:1 1 0;min-width:max-content;
+  appearance:none;-webkit-appearance:none;background:transparent;border:0;cursor:pointer;
+  padding:13px 16px;border-radius:var(--pill);
+  font-size:.9375rem;font-weight:500;letter-spacing:-.01em;
+  color:var(--text-dim);white-space:nowrap;
+  transition:color .24s var(--ease),background .24s var(--ease),box-shadow .24s var(--ease);
+}
+.svc-tabs__btn:hover{color:var(--text)}
+.svc-tabs__btn[aria-selected="true"]{
+  background:var(--surface-2);color:var(--text);
+  box-shadow:inset 0 0 0 1px var(--line-strong);
+}
+.svc-tabs__btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+
+#catalogo{scroll-margin-top:calc(var(--header-h) + 14px)}
+.svc-tab[hidden]{display:none}
+.svc-tab__media{
+  position:relative;margin:0;aspect-ratio:16/9;
+  border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;
+  background:var(--bg-2);line-height:0;
+  box-shadow:0 40px 90px -50px rgba(0,0,0,.95);
+}
+.svc-tab__media img,
+.svc-tab__media video{width:100%;height:100%;object-fit:cover}
+.svc-tab__media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 55%,rgba(6,21,35,.4) 100%);
+}
+/* el vídeo del ERP es vertical: se centra sobre el marco en vez de recortarse */
+.svc-tab__media--portrait{
+  display:flex;align-items:center;justify-content:center;padding:26px;
+  background:
+    radial-gradient(ellipse at 50% 25%,rgba(46,211,242,.16),transparent 62%),
+    var(--bg-2);
+}
+/* imagen de datos como fondo difuminado detrás del vídeo vertical */
+.svc-tab__media-bg{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.15);filter:blur(22px) saturate(1.05);
+  opacity:.32;z-index:0;
+}
+.svc-tab__media--portrait::after{z-index:1}
+.svc-tab__media--portrait video{
+  position:relative;z-index:2;
+  width:auto;height:100%;max-width:none;object-fit:contain;
+  border-radius:14px;border:1px solid var(--line);
+  box-shadow:0 30px 70px -28px rgba(0,0,0,.95);
+}
+
+/* CRM/ERP (escritorio): marco vertical a la izquierda, texto a su derecha */
+@media (min-width:1041px){
+  #crm:not([hidden]){
+    display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);
+    gap:clamp(32px,4.5vw,64px);align-items:start;
+  }
+  #crm .svc-tab__media--portrait{
+    aspect-ratio:9/16;position:sticky;top:calc(var(--header-h) + 28px);
+  }
+  #crm .svc-tab__grid{grid-template-columns:1fr;gap:22px;margin-top:0}
+  #crm .svc-tab__intro{position:static}
+  #crm .svc-tab__intro p{max-width:62ch}
+}
+.svc-tab__grid{
+  display:grid;grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);
+  gap:clamp(28px,4vw,60px);
+  margin-top:clamp(28px,3.4vw,44px);
+}
+.svc-tab__intro{position:sticky;top:calc(var(--header-h) + 28px);align-self:start}
+.svc-tab__intro h3{margin-top:16px;font-size:clamp(1.4rem,2.4vw,1.85rem)}
+.svc-tab__intro p{margin-top:14px;font-size:.9688rem;max-width:38ch}
+.svc-tab__rows .svc-row:first-child{padding-top:0}
+.svc-tab__rows .feature-list{margin-top:22px}
+
+/* ---------- catálogo de servicios ---------- */
+.svc-block{margin-top:56px}
+.svc-block:first-of-type{margin-top:0}
+.svc-block h3{
+  display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:16px;
+  border-bottom:1px solid var(--line-strong);margin-bottom:4px;
+}
+.svc-block h3 em{
+  font-style:normal;font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);
+}
+.svc-row{padding:22px 0;border-bottom:1px solid var(--line)}
+.svc-row b{font-weight:500;font-size:1.0625rem;letter-spacing:-.012em;display:block;margin-bottom:6px}
+.svc-row p{color:var(--text-dim);font-size:.9375rem;max-width:72ch}
+/* datos: texto a un lado, imagen completa al otro */
+.svc-split{display:grid;grid-template-columns:1fr minmax(0,.92fr);gap:clamp(32px,4.5vw,60px);align-items:center;margin-top:6px}
+.svc-split__text .svc-row:first-child{padding-top:0}
+.svc-split__media{margin:0;align-self:center}
+.svc-split__media img{
+  width:100%;height:auto;display:block;border-radius:14px;
+  border:1px solid var(--line);background:#0a1420;
+}
+.svc-split__media figcaption{
+  color:var(--text-dim);font-size:.8125rem;line-height:1.5;margin-top:14px;max-width:44ch;
+}
+
+/* ---------- showcase con vídeo vertical ---------- */
+.showcase{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(32px,5vw,64px);align-items:center}
+.showcase__video{
+  border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  background:#0A2033;line-height:0;box-shadow:0 30px 70px -40px rgba(0,0,0,.9);
+}
+.showcase__video video{width:100%}
+
+/* ---------- perfil ---------- */
+.profile{display:grid;grid-template-columns:.65fr 1.35fr;gap:clamp(32px,5vw,60px);align-items:start}
+.profile__photo{
+  aspect-ratio:4/5;border:1px dashed var(--line-strong);border-radius:var(--r-lg);
+  background:var(--surface);display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:28px;color:var(--text-faint);font-size:.875rem;line-height:1.5;
+}
+.profile h3{margin-bottom:6px}
+.profile__role{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.75rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--cyan);margin-bottom:22px;display:block;
+}
+.profile p{color:var(--text-dim);margin-bottom:16px;max-width:66ch}
+.profile p:last-child{margin-bottom:0}
+
+/* ---------- CTA final ---------- */
+.cta{
+  border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(40px,6vw,72px);
+  background:
+    radial-gradient(ellipse at 20% 0%,rgba(46,211,242,.14),transparent 58%),
+    radial-gradient(ellipse at 90% 100%,rgba(240,180,78,.09),transparent 55%),
+    var(--bg-2);
+  text-align:center;position:relative;overflow:hidden;isolation:isolate;
+}
+.cta__body{position:relative;z-index:2}
+.cta__mark{width:112px;margin:0 auto 26px;opacity:1}
+.cta__mark--mascot{width:clamp(184px,25vw,288px);margin-bottom:14px;filter:drop-shadow(0 24px 50px rgba(46,211,242,.22))}
+.cta h2{max-width:20ch;margin-inline:auto}
+.cta .lead{max-width:52ch;margin:20px auto 0}
+.cta .btn-row{justify-content:center;margin-top:34px}
+
+/* CTA compacto con fondo marino */
+.cta{
+  padding:clamp(26px,3.6vw,40px) clamp(22px,4vw,48px);
+  background:
+    radial-gradient(circle at 12% 78%,rgba(120,220,255,.16) 0 3px,transparent 4px),
+    radial-gradient(circle at 18% 62%,rgba(120,220,255,.12) 0 2px,transparent 3px),
+    radial-gradient(circle at 86% 70%,rgba(120,220,255,.14) 0 4px,transparent 5px),
+    radial-gradient(circle at 80% 48%,rgba(120,220,255,.1) 0 2px,transparent 3px),
+    radial-gradient(circle at 93% 30%,rgba(120,220,255,.1) 0 3px,transparent 4px),
+    linear-gradient(105deg,transparent 28%,rgba(46,211,242,.07) 36%,transparent 46%),
+    linear-gradient(80deg,transparent 52%,rgba(46,211,242,.06) 60%,transparent 70%),
+    radial-gradient(ellipse at 50% -10%,rgba(46,211,242,.22),transparent 60%),
+    linear-gradient(180deg,#0B3552 0%,#08243C 55%,#041525 100%);
+}
+.cta__mark--mascot{width:clamp(96px,11vw,128px);margin-bottom:6px;filter:drop-shadow(0 14px 28px rgba(46,211,242,.3))}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.8rem);max-width:26ch}
+.cta .lead{font-size:.9375rem;max-width:60ch;margin-top:12px}
+.cta .btn-row{margin-top:22px}
+/* CTA en fila: mascota | texto | botones */
+.cta{text-align:left}
+.cta__body{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;
+  grid-template-areas:"mark title btns" "mark lead btns";
+  column-gap:clamp(18px,3vw,36px);align-items:center;
+}
+.cta__mark--mascot{grid-area:mark;width:clamp(84px,9vw,112px);margin:0}
+.cta h2{grid-area:title;max-width:none;margin:0;align-self:end}
+.cta .lead{grid-area:lead;max-width:62ch;margin:8px 0 0;align-self:start}
+.cta .btn-row{grid-area:btns;margin:0;justify-content:flex-end;flex-wrap:wrap}
+@media (max-width:900px){
+  .cta{text-align:center}
+  .cta__body{grid-template-columns:1fr;grid-template-areas:"mark" "title" "lead" "btns";row-gap:6px;justify-items:center}
+  .cta__mark--mascot{margin:0 auto 4px}
+  .cta .lead{margin-inline:auto}
+  .cta .btn-row{justify-content:center;margin-top:16px}
+}
+
+/* ---------- formulario ---------- */
+.form{display:grid;gap:18px}
+.field{display:grid;gap:8px}
+.field label{font-size:.875rem;color:var(--text-dim);font-weight:500}
+.field input,.field textarea,.field select{
+  width:100%;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:13px 14px;font-size:1rem;color:var(--text);
+  transition:border-color .2s var(--ease),background .2s var(--ease);
+}
+.field textarea{min-height:130px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:var(--text-faint)}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--cyan);background:var(--surface-2);
+}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:.875rem;color:var(--text-dim)}
+.consent input{width:17px;height:17px;margin-top:3px;accent-color:var(--cyan);flex-shrink:0}
+
+.form-panel{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(28px,4vw,44px);
+}
+.form-panel h2{font-size:clamp(1.5rem,2.4vw,1.9rem);margin-bottom:10px}
+.form-panel>p{color:var(--text-dim);font-size:.9375rem;margin-bottom:30px;max-width:52ch}
+.form .btn{margin-top:6px;width:100%}
+.form-note{margin-top:16px;font-size:.8125rem;color:var(--text-faint);line-height:1.5}
+
+.contact-layout{display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(40px,5vw,72px);align-items:start}
+.side h3{font-size:1.0625rem;margin-bottom:10px}
+.side p{color:var(--text-dim);font-size:.9375rem}
+.side-block{padding:24px 0;border-bottom:1px solid var(--line)}
+.side-block:first-child{padding-top:0}
+.side-block:last-child{border-bottom:0}
+.side-block a{color:var(--cyan)}
+.side-block a:hover{text-decoration:underline}
+
+/* ---------- footer ---------- */
+.footer{border-top:1px solid var(--line);padding:clamp(56px,7vw,80px) 0 36px;background:var(--bg)}
+.footer__top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:48px}
+.footer__brand img{height:36px;margin-bottom:20px}
+.footer__brand p{color:var(--text-dim);font-size:.9375rem;max-width:38ch}
+.footer h4{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.6875rem;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);margin-bottom:18px;
+}
+.footer li{margin-bottom:11px}
+.footer li a{font-size:.9375rem;color:var(--text-dim);transition:color .2s var(--ease)}
+.footer li a:hover{color:var(--cyan)}
+.footer__bottom{
+  margin-top:56px;padding-top:24px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
+  font-size:.8125rem;color:var(--text-faint);
+}
+
+/* ---------- banda manifiesto (foto desenfocada + frase) ---------- */
+.manifesto{
+  position:relative;overflow:hidden;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:clamp(76px,10vw,140px) 0;
+}
+.manifesto .bg-photo img{filter:blur(30px) saturate(1.3);transform:scale(1.25)}
+.manifesto .bg-photo::after{
+  background:radial-gradient(ellipse at 62% 40%,rgba(6,21,35,.62),rgba(6,21,35,.94) 70%);
+}
+.manifesto .wrap{position:relative;z-index:2}
+.manifesto h2{font-size:clamp(1.9rem,4.4vw,3.1rem);max-width:16ch}
+.manifesto p{margin-top:24px;color:var(--text-dim);max-width:50ch;font-size:1.0625rem}
+.manifesto .btn-row{margin-top:30px}
+
+/* ---------- contraste antes / después ---------- */
+.contrast{
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;
+}
+.contrast__col{background:var(--bg);padding:clamp(26px,3.4vw,42px)}
+.contrast__col--after{background:var(--bg-2)}
+.contrast__tag{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.6875rem;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);
+}
+.contrast__col--after .contrast__tag{color:var(--volt)}
+.contrast ul{margin-top:24px;display:grid;gap:15px}
+.contrast li{
+  display:flex;gap:13px;align-items:flex-start;
+  font-size:.9688rem;line-height:1.5;color:var(--text-faint);
+}
+.contrast li::before{
+  content:"";width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:9px;
+  background:var(--text-faint);opacity:.7;
+}
+.contrast__col--after li{color:var(--text-dim)}
+.contrast__col--after li b{color:var(--text);font-weight:500}
+.contrast__col--after li::before{background:var(--volt);box-shadow:0 0 0 3px rgba(228,253,18,.18);opacity:1}
+
+/* ---------- foto ancha dentro de un bloque de servicio ---------- */
+.svc-photo{
+  position:relative;margin-top:30px;border-radius:var(--r-lg);overflow:hidden;
+  border:1px solid var(--line);background:var(--bg-2);
+  display:grid;grid-template-columns:1fr;isolation:isolate;
+}
+.svc-photo img{
+  grid-area:1/1;width:100%;height:100%;object-fit:cover;
+  aspect-ratio:21/9;opacity:.42;filter:saturate(.85);
+}
+.svc-photo__text{
+  grid-area:1/1;z-index:2;align-self:end;
+  padding:clamp(26px,3.6vw,44px);
+  background:linear-gradient(180deg,rgba(6,21,35,.15) 0%,rgba(6,21,35,.82) 55%,rgba(6,21,35,.95) 100%);
+}
+.svc-photo__text b{
+  display:block;font-size:clamp(1.0625rem,1.8vw,1.35rem);font-weight:500;
+  letter-spacing:-.015em;line-height:1.3;max-width:26ch;
+}
+.svc-photo__text span{display:block;margin-top:10px;font-size:.9063rem;color:var(--text-dim);max-width:58ch}
+
+/* ---------- desplegable ---------- */
+.field select{
+  appearance:none;-webkit-appearance:none;-moz-appearance:none;
+  padding-right:42px;cursor:pointer;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2396C4E2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;background-size:17px;
+}
+/* el desplegable nativo se pinta sobre fondo claro: forzamos texto oscuro para que se lea */
+.field select option{background-color:#FFFFFF;color:#0A2033}
+.field select option:disabled{color:#7A8894}
+
+/* ---------- responsive ---------- */
+@media (max-width:1040px){
+  .svc-tab__grid{grid-template-columns:1fr;gap:26px}
+  .svc-tab__intro{position:static}
+  .svc-tab__intro p{max-width:62ch}
+  .svc-intro{grid-template-columns:1fr;align-items:start;gap:18px}
+}
+@media (max-width:760px){
+  .svc-tabs__bar{border-radius:var(--r)}
+  .svc-tabs__btn{flex:0 0 auto;padding:11px 15px;font-size:.875rem}
+  .svc-tab__media{aspect-ratio:4/3}
+  .svc-tab__media--portrait{padding:18px}
+  /* recorrido: la pila sticky se mantiene en móvil, con tarjetas compactas */
+  .stack__item{top:calc(var(--header-h) + 10px + var(--i,0) * 12px);padding-bottom:14px}
+  .stack__card{padding:20px 20px 22px;box-shadow:0 -14px 34px -22px rgba(0,0,0,.95)}
+  .stack__ghost{font-size:4.5rem;top:-.1em}
+  .stack__head{margin-bottom:8px}
+  .stack__head .funnel__badge{display:none}
+  .stack__card h3{font-size:1.3rem;margin-bottom:8px}
+  .stack__card p{font-size:.9375rem;line-height:1.5}
+  /* menos texto en móvil */
+  .svc-intro .lead,
+  .svc-tab__intro .muted,
+  .svc-tab .note{display:none}
+}
+@media (max-width:960px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .logo-wall{grid-template-columns:repeat(4,1fr)}
+  .footer__top{grid-template-columns:1fr 1fr;gap:40px}
+  .footer__brand{grid-column:1/-1}
+}
+@media (max-width:880px){
+  .contrast{grid-template-columns:1fr}
+  .split,.split--wide-media,.showcase,.profile,.contact-layout{grid-template-columns:1fr}
+  .svc-split{grid-template-columns:1fr;gap:28px}
+  .svc-split__media{max-width:460px;margin-inline:auto}
+  .showcase__video{max-width:340px;margin-inline:auto}
+  .profile__photo{max-width:280px;aspect-ratio:1/1}
+}
+@media (max-width:860px){
+  .nav,.header__cta .btn{display:none}
+  .burger{display:flex}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  .svc-photo img{aspect-ratio:4/3}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .logo-wall{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:1fr}
+  .field-row{grid-template-columns:1fr}
+  .footer__top{grid-template-columns:1fr}
+  .funnel__item{grid-template-columns:1fr;gap:12px;padding:26px 22px}
+  .funnel__badge{padding-top:0}
+  .hero{min-height:auto}
+  .hero__meta{gap:20px}
+  .hero__meta>div{min-width:44%}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition-duration:.01ms!important}
+}
+</style>
+<link rel="stylesheet" href="/assets/scroll-fx.css">
+<script>if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('sfx-ready')}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://sardia.es/ca/servicios.html#webpage",
+      "url": "https://sardia.es/ca/servicios.html",
+      "name": "Serveis — SardIA",
+      "description": "Auditoria de processos, automatització de processos, quadres de comandament, CRM i ERP a mida, formació, models de predicció i creació de pàgines web amb SEO i AEO.",
+      "inLanguage": "ca-ES",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://sardia.es/ca/",
+        "name": "SardIA"
+      },
+      "dateModified": "2026-12-07"
+    },
+    {
+      "@type": "Service",
+      "name": "Consultoria de dades i intel·ligència artificial",
+      "serviceType": "Consultoría de datos, automatización e IA",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://sardia.es/#organization",
+        "name": "SardIA",
+        "url": "https://sardia.es/ca/"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "url": "https://sardia.es/ca/servicios.html",
+      "description": "Auditoria de processos, automatització de processos, quadres de comandament, CRM i ERP a mida, formació, models de predicció i creació de pàgines web amb SEO i AEO.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de SardIA",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Auditoria de processos",
+              "description": "Miramos cómo se trabaja realmente en cada área y salimos con los circuitos sobre papel y un plan priorizado."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automatización de procesos y RPA",
+              "description": "Automatización de circuitos concretos (factura a contabilidad, pedido a hoja de cálculo, lead a CRM) y agentes o bots conversacionales por WhatsApp o correo."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Dades i quadres de comandament",
+              "description": "Limpieza y estructuración de datos, cuadros de mando a medida que se refrescan solos e informes automáticos."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM y ERP a medida",
+              "description": "CRM y ERP conectados para pymes: facturación y cobros, control de stock, entrada multicanal y seguimiento comercial."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Formación en IA",
+              "description": "Talleres prácticos de IA sobre los documentos reales del equipo, y formación a particulares y centros educativos."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Predicción de negocio (machine learning)",
+              "description": "Modelos de previsión de ventas, demanda o facturación a partir del histórico propio, con el error traducido a euros."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Creación de páginas web con SEO y AEO",
+              "description": "Webs animadas a medida, codificadas a mano, preparadas para el SEO clásico y para el AEO de los buscadores de IA."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://sardia.es/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serveis",
+          "item": "https://sardia.es/ca/servicios.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/type.css">
+  <!-- Analitica sin cookies (Umami autoalojado en el VPS de SardIA) -->
+  <script defer src="https://datos.sardia.es/script.js" data-website-id="4bad1c82-89f0-453d-bab6-27a1ff717719" data-domains="sardia.es"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html" aria-label="SardIA — inici">
+      <img src="/assets/logo6_hor.png" alt="SardIA">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="index.html">Inici</a>
+      <a href="servicios.html" aria-current="page">Serveis</a>
+      <a href="nosotros.html">Nosaltres</a>
+      <a href="contacto.html">Contacte</a>
+    </nav>
+    <div class="header__cta">
+      <a class="btn btn--primary btn--sm" href="contacto.html">Reserva una trucada</a>
+      <button class="burger" type="button" aria-label="Obrir menú" aria-expanded="false" data-menu-toggle>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" data-menu-panel>
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">Inici</a></li>
+      <li><a href="servicios.html">Serveis</a></li>
+      <li><a href="nosotros.html">Nosaltres</a></li>
+      <li><a href="contacto.html">Contacte</a></li>
+    </ul>
+    <a class="btn btn--primary" href="contacto.html">Reserva una trucada</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="bg-photo"><img src="/assets/pipeline-datos.jpg" alt=""></div>
+    <div class="wrap">
+      <span class="eyebrow eyebrow--volt">Serveis</span>
+      <h1>Del diagnòstic<br>a l'arquitectura</h1>
+      <p class="lead">Un catàleg per triar i quatre esglaons per no equivocar-te. Ningú puja al següent fins que l'anterior ha donat un resultat que es pot veure.</p>
+      <div class="btn-row" style="margin-top:32px">
+        <a class="btn btn--primary" href="contacto.html">Sol·licitar auditoria</a>
+        <a class="btn btn--ghost" href="#catalogo">Veure el catàleg</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CATÁLOGO ==================== -->
+  <section class="section" id="catalogo">
+    <div class="wrap">
+      <div class="svc-intro">
+        <div class="svc-intro__title">
+          <span class="eyebrow">Catàleg</span>
+          <h2>Què podem fer <span class="hl--volt">per tu</span></h2>
+        </div>
+      </div>
+
+      <div class="svc-tabs">
+        <div class="svc-tabs__bar" role="tablist" aria-label="Catàleg de serveis">
+          <button class="svc-tabs__btn" type="button" role="tab" id="tab-datos" aria-controls="datos" aria-selected="true" tabindex="0">Dades i BI</button>
+          <button class="svc-tabs__btn" type="button" role="tab" id="tab-automatizacion" aria-controls="automatizacion" aria-selected="false" tabindex="-1">Automatització i IA</button>
+          <button class="svc-tabs__btn" type="button" role="tab" id="tab-crm" aria-controls="crm" aria-selected="false" tabindex="-1">CRM i ERP</button>
+          <button class="svc-tabs__btn" type="button" role="tab" id="tab-formacion" aria-controls="formacion" aria-selected="false" tabindex="-1">Formació</button>
+          <button class="svc-tabs__btn" type="button" role="tab" id="tab-ml" aria-controls="ml" aria-selected="false" tabindex="-1">Predicció</button>
+          <button class="svc-tabs__btn" type="button" role="tab" id="tab-web" aria-controls="web" aria-selected="false" tabindex="-1">Webs</button>
+        </div>
+
+        <div class="svc-tab is-active" id="datos" role="tabpanel" aria-labelledby="tab-datos">
+          <figure class="svc-tab__media">
+            <video autoplay muted loop playsinline preload="metadata" poster="/assets/dashboard-monitor.jpg" aria-label="Demostració d&#x27;un quadre de comandament amb els indicadors del negoci actualitzant-se sols">
+              <source src="/assets/servicio-datos-bi.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <div class="svc-tab__grid">
+            <div class="svc-tab__intro">
+              <span class="eyebrow">La base de tot</span>
+              <h3>Dades i quadres de comandament</h3>
+              <p class="muted">Sense una dada fiable a sota, qualsevol automatització només serveix per equivocar-se més ràpid. Per això comencem aquí.</p>
+            </div>
+            <div class="svc-tab__rows">
+            <div class="svc-row">
+              <b>Neteja i estructuració de dades</b>
+              <p>Deixar la informació en un estat sobre el qual es pugui construir: sense duplicats, amb criteris coherents i amb una única versió de cada xifra.</p>
+            </div>
+            <div class="svc-row">
+              <b>Quadres de comandament a mida</b>
+              <p>Els indicadors que de veritat mires, en una pantalla que es refresca sola des de les teves fonts. S'ha acabat demanar-li a algú l'Excel del mes.</p>
+            </div>
+            <div class="svc-row" style="border-bottom:0">
+              <b>Informes automàtics</b>
+              <p>El mateix resum, amb la periodicitat que et convingui, arribant sol per correu o per WhatsApp.</p>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-tab" id="automatizacion" role="tabpanel" aria-labelledby="tab-automatizacion" hidden>
+          <figure class="svc-tab__media">
+            <video autoplay muted loop playsinline preload="metadata" poster="/assets/agentes-panel.jpg" aria-label="Demostració d&#x27;agents d&#x27;IA i automatitzacions atenent tasques del negoci">
+              <source src="/assets/servicio-agentes-ia.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <div class="svc-tab__grid">
+            <div class="svc-tab__intro">
+              <span class="eyebrow">El que avui es fa a mà</span>
+              <h3>Automatització i agents</h3>
+              <p class="muted">Si cada setmana es repeteix el mateix circuit, es defineix un cop i deixa d'ocupar ningú.</p>
+            </div>
+            <div class="svc-tab__rows">
+            <div class="svc-row">
+              <b>Automatització d'un flux concret</b>
+              <p>Si cada setmana fas el mateix —passar dades d'un lloc a un altre, enviar el mateix avís, generar el mateix document— això es pot fer sol. Defineixes el circuit un cop: què l'engega, quins passos segueix i on acaba. A partir d'aquí no hi tornes a tocar.</p>
+            </div>
+            <div class="svc-row">
+              <b>Agents IA</b>
+              <p>Oferim diferents tipus d'agents a mida segons el que necessiti el teu negoci: de correus, de seguiment de clients, d'informes automàtics... entre d'altres.</p>
+            </div>
+            <div class="svc-row" style="border-bottom:0">
+              <b>Bots conversacionals</b>
+              <p>Un assistent que respon les preguntes més habituals dels teus clients per WhatsApp o correu, a qualsevol hora del dia. Sap el que tu li ensenyes sobre el teu negoci, i quan apareix quelcom que no pot resoldre, avisa una persona perquè agafi el relleu.</p>
+            </div>
+              <p class="note"><b>Sobre el cost de la IA.</b> Quan un flux fa servir un model de llenguatge, l'API va a part i es factura a cost, sense marge. Veus la despesa real des del primer dia.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-tab" id="crm" role="tabpanel" aria-labelledby="tab-crm" hidden>
+          <figure class="svc-tab__media svc-tab__media--portrait">
+            <img class="svc-tab__media-bg" src="/assets/bi-isometrico.jpg" alt="" aria-hidden="true" loading="lazy">
+            <video autoplay muted loop playsinline preload="metadata" aria-label="Demostració del CRM i ERP a mida funcionant">
+              <source src="/assets/dashboard-demo.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <div class="svc-tab__grid">
+            <div class="svc-tab__intro">
+              <span class="eyebrow">El client escriu, el sistema respon</span>
+              <h3>CRM i ERP automatitzats</h3>
+              <p class="muted">La teva operativa i les teves vendes connectades en un sol lloc. El punt de trobada entre captar clients i gestionar el teu negoci.</p>
+            </div>
+            <div class="svc-tab__rows">
+              <div class="svc-row">
+                <b>ERP i CRM a mida</b>
+                <p>Dissenyat per a empreses que necessiten més potència i ordre que un full d'Excel, però sense la complexitat ni els costos desorbitats d'un programari tradicional.</p>
+              </div>
+              <ul class="feature-list feature-list--single">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg><span><b>Facturació i cobraments connectats: </b>Generació automàtica de pressupostos, factures recurrents i sincronització directa amb la teva passarel·la de pagament o gestoria.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg><span><b>Control d'estoc i alertes de ruptura: </b>Si vens producte o material, l'inventari es descompta automàticament amb cada venda i t'avisa quan un article baixa del mínim fixat.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg><span><b>Entrada multicanal: </b>correu, WhatsApp, xarxes i formulari web al mateix lloc.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg><span><b>Qualificació i seguiment comercial: </b>per atendre abans qui està més a prop de comprar.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg><span><b>Generació i signatura de propostes amb 1 clic: </b>Crea pressupostos a partir de plantilles amb les dades del client ja introduïdes.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg><span><b>Reactivació automàtica de clients inactius: </b>El sistema detecta comptes sense compres ni interacció en més de 60 dies i dispara un missatge personalitzat.</span></li>
+              </ul>
+              <p class="note"><b>Per on començar?</b> Tu marques la prioritat segons el que et tregui la son avui.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-tab" id="formacion" role="tabpanel" aria-labelledby="tab-formacion" hidden>
+          <figure class="svc-tab__media">
+            <img src="/assets/formacion-taller.jpg" alt="Dues persones construint juntes una automatització davant de la pantalla" loading="lazy">
+          </figure>
+          <div class="svc-tab__grid">
+            <div class="svc-tab__intro">
+              <span class="eyebrow">Que no depengui de nosaltres</span>
+              <h3>Formació</h3>
+              <p class="muted">S'aprèn amb els vostres propis documents al davant. Res de diapositives ni d'exemples de manual.</p>
+            </div>
+            <div class="svc-tab__rows">
+            <div class="svc-row">
+              <b>Tallers d'IA per a perfils administratius</b>
+              <p>Redacció, organització de la feina i gestió documental amb assistents d'IA. Es treballa sobre els documents reals de l'equip, no sobre exemples de manual.</p>
+            </div>
+            <div class="svc-row" style="border-bottom:0">
+              <b>Formació a particulars i centres educatius</b>
+              <p>Per a qui vol millorar les seves competències pel seu compte, i per a escoles que volen portar aquestes eines a l'aula.</p>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-tab" id="ml" role="tabpanel" aria-labelledby="tab-ml" hidden>
+          <figure class="svc-tab__media">
+            <img src="/assets/prediccion-forecast.jpg" alt="Quadre de previsió de creixement amb la tendència estimada i l&#x27;interval de confiança" loading="lazy">
+          </figure>
+          <div class="svc-tab__grid">
+            <div class="svc-tab__intro">
+              <span class="eyebrow eyebrow--volt">Machine learning</span>
+              <h3>Predicció de negoci</h3>
+              <p class="muted">El que passarà, estimat sobre el teu propi històric i amb el marge d'error traduït a euros.</p>
+            </div>
+            <div class="svc-tab__rows">
+            <div class="svc-row" style="border-bottom:0">
+              <b>Models de previsió a mida</b>
+              <p>Previsió de vendes, de demanda o de facturació construïda sobre el teu propi històric. Les mètriques de validació te les traduïm a termes de negoci: quant s'equivoca el model i què significa això en el teu compte de resultats.</p>
+            </div>
+              <p class="note">Necessita un històric de dades raonablement net i amb prou recorregut. Si no n'hi ha, l'honest és començar per ordenar les dades i tornar a parlar-ne més endavant.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="svc-tab" id="web" role="tabpanel" aria-labelledby="tab-web" hidden>
+          <figure class="svc-tab__media">
+            <img src="/assets/web-showcase.jpg" alt="Portàtil mostrant una web animada feta a mida" loading="lazy">
+          </figure>
+          <div class="svc-tab__grid">
+            <div class="svc-tab__intro">
+              <span class="eyebrow">Que et trobin, humans i màquines</span>
+              <h3>Creació de pàgines web</h3>
+              <p class="muted">Webs animades, no plantilles amb el teu logotip a sobre. Es codifica a mà, així que pesa poc i carrega ràpid.</p>
+            </div>
+            <div class="svc-tab__rows">
+            <div class="svc-row">
+              <b>Disseny i producció a mida</b>
+              <p>Primer es fixa la marca: com sona, què transmet, a qui parla. Després es generen les imatges i les animacions, i només llavors es munta. És més lent que obrir una plantilla, i es nota en el resultat.</p>
+            </div>
+            <div class="svc-row">
+              <b>SEO i AEO</b>
+              <p>El SEO clàssic per a Google, i l'AEO per al que ve darrere: cada cop més gent pregunta a una IA en lloc de cercar, i qui entra a les webs són els seus rastrejadors. Preparem la teva perquè et recomanin a tu quan algú pregunti pel teu sector.</p>
+            </div>
+            <div class="svc-row" style="border-bottom:0">
+              <b>Formularis connectats</b>
+              <p>El formulari no acaba en una safata d'entrada: entra directament al flux, crea la fitxa i dispara la resposta. La web deixa de ser un fullet i passa a ser la porta del sistema.</p>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ==================== EL RECORRIDO ==================== -->
+  <section class="section" id="recorrido">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">El recorregut</span>
+        <h2>Quatre esglaons, i només puges si l'anterior <span class="hl--volt">ha funcionat</span></h2>
+      </div>
+
+      <div class="stack">
+        <article class="stack__item" id="auditoria" style="--i:0">
+          <div class="stack__card">
+            <span class="stack__ghost" aria-hidden="true">01</span>
+            <div class="stack__head">
+              <span class="funnel__n">PAS 01</span>
+              <span class="funnel__badge">Punt de partida</span>
+            </div>
+            <h3>Auditoria</h3>
+            <p>Mirem com es treballa realment a cada àrea. Sortim amb els circuits sobre paper i un pla prioritzat. Encara que paris aquí, t'endús un mapa del teu negoci que abans no existia.</p>
+          </div>
+        </article>
+        <article class="stack__item" id="express" style="--i:1">
+          <div class="stack__card">
+            <span class="stack__ghost" aria-hidden="true">02</span>
+            <div class="stack__head">
+              <span class="funnel__n">PAS 02</span>
+              <span class="funnel__badge">Primer resultat visible</span>
+            </div>
+            <h3>Implementació Exprés</h3>
+            <p>Es tria un procés dels que van sortir a l'auditoria, es munta i es deixa funcionant. És la manera barata de comprovar si t'encaixa treballar amb nosaltres.</p>
+          </div>
+        </article>
+        <article class="stack__item" id="arquitectura" style="--i:2">
+          <div class="stack__card">
+            <span class="stack__ghost" aria-hidden="true">03</span>
+            <div class="stack__head">
+              <span class="funnel__n">PAS 03</span>
+              <span class="funnel__badge">Desenvolupament a mida</span>
+            </div>
+            <h3>Arquitectura i MVP</h3>
+            <p>On viu la dada, com es connecten els sistemes i què continua sent decisió d'una persona. Es lliura per versions i cada una es prova amb el teu equip.</p>
+          </div>
+        </article>
+        <article class="stack__item" id="acompanamiento" style="--i:3">
+          <div class="stack__card">
+            <span class="stack__ghost" aria-hidden="true">04</span>
+            <div class="stack__head">
+              <span class="funnel__n">PAS 04</span>
+              <span class="funnel__badge">Contacte continu</span>
+            </div>
+            <h3>Acompanyament</h3>
+            <p>Un projecte no acaba quan es lliura. Reunions periòdiques. Si alguna cosa no s'utilitza com esperàvem, es canvia.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <div class="cta__body">
+          <img class="cta__mark cta__mark--mascot" src="/assets/mascota.png" alt="Mascota de SardIA, una manta ratlla">
+          <h2>Per on començar en el teu cas?</h2>
+          <p class="lead">Pots contractar un servei sol, però el que de veritat transforma un negoci és aplicar-los com un procés complet. A l'auditoria veiem per on convé arrencar i com es connecten els següents passos.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="contacto.html">Sol·licitar auditoria</a>
+            <a class="btn btn--ghost" href="nosotros.html">Conèixer SardIA</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="/assets/logo6_hor.png" alt="SardIA">
+        <p>Consultoria de dades i intel·ligència artificial. Domina els nous corrents: impulsa el teu negoci cap a la modernitat</p>
+      </div>
+      <div>
+        <h4>Serveis</h4>
+        <ul>
+          <li><a href="servicios.html#auditoria">Auditoria de processos</a></li>
+          <li><a href="servicios.html#automatizacion">Automatització de processos</a></li>
+          <li><a href="servicios.html#datos">Dades i quadres de comandament</a></li>
+          <li><a href="servicios.html#crm">CRM i ERP automatitzats</a></li>
+          <li><a href="servicios.html#formacion">Formació</a></li>
+          <li><a href="servicios.html#ml">Predicció de negoci</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sard<span style="color:var(--volt)">IA</span></h4>
+        <ul>
+          <li><a href="nosotros.html">Nosaltres</a></li>
+          <li><a href="servicios.html#web">Creació de pàgines web</a></li>
+          <li><a href="contacto.html">Contacte</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 SardIA. Tots els drets reservats.</span>
+      <span class="footer__legal"><a href="aviso-legal.html">Avís legal</a> · <a href="privacidad.html">Política de privacitat</a></span>
+      <span>Dades, automatització i intel·ligència artificial</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.querySelector('[data-menu-toggle]');
+  var panel = document.querySelector('[data-menu-panel]');
+  if(!btn || !panel) return;
+  btn.addEventListener('click', function(){
+    var open = panel.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Tancar menú' : 'Obrir menú');
+  });
+})();
+</script>
+
+<script>
+/* Catálogo de servicios: pestañas accesibles + soporte de anclas (#datos, #crm...) */
+(function(){
+  var bar = document.querySelector('.svc-tabs__bar');
+  if(!bar) return;
+  var btns   = Array.prototype.slice.call(bar.querySelectorAll('.svc-tabs__btn'));
+  var panels = btns.map(function(b){ return document.getElementById(b.getAttribute('aria-controls')); });
+
+  function select(id, focus){
+    var i = btns.findIndex ? btns.findIndex(function(b){ return b.getAttribute('aria-controls') === id; })
+                           : -1;
+    if(i < 0) return false;
+    btns.forEach(function(b, k){
+      var on = (k === i);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.setAttribute('tabindex', on ? '0' : '-1');
+      var pane = panels[k];
+      if(!pane) return;
+      pane.hidden = !on;
+      pane.classList.toggle('is-active', on);
+      /* si el reveal por scroll dejó algo oculto, se fuerza al mostrar la pestaña */
+      if(on){
+        pane.querySelectorAll('.svc-row,.feature-list,.stats,.media').forEach(function(el){
+          el.classList.add('is-visible');
+        });
+      }
+    });
+    if(focus) btns[i].focus();
+    return true;
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){ select(b.getAttribute('aria-controls')); });
+  });
+
+  bar.addEventListener('keydown', function(e){
+    var i = btns.indexOf(document.activeElement);
+    if(i < 0) return;
+    var next = null;
+    if(e.key === 'ArrowRight') next = (i + 1) % btns.length;
+    else if(e.key === 'ArrowLeft') next = (i - 1 + btns.length) % btns.length;
+    else if(e.key === 'Home') next = 0;
+    else if(e.key === 'End') next = btns.length - 1;
+    if(next === null) return;
+    e.preventDefault();
+    select(btns[next].getAttribute('aria-controls'), true);
+  });
+
+  function goToCatalog(smooth){
+    var cat = document.getElementById('catalogo');
+    if(cat) cat.scrollIntoView({behavior: smooth ? 'smooth' : 'auto', block:'start'});
+  }
+
+  function fromHash(smooth){
+    var id = (location.hash || '').replace('#','');
+    if(!id) return;
+    if(select(id)) goToCatalog(smooth);
+  }
+
+  /* al entrar con ancla (servicios.html#crm) el salto se hace tras la carga:
+     el panel esta oculto al parsear, asi que el navegador no puede saltar solo. */
+  fromHash(false);
+  if(document.readyState !== 'complete'){
+    window.addEventListener('load', function(){ setTimeout(function(){ fromHash(false); }, 0); });
+  }
+  window.addEventListener('hashchange', function(){ fromHash(true); });
+
+  /* enlaces internos del pie / de la navegación hacia una pestaña */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    var hash = href.indexOf('#') >= 0 ? href.slice(href.indexOf('#') + 1) : '';
+    if(!hash) return;
+    var samePage = href.charAt(0) === '#' || href.indexOf('servicios.html#') === 0;
+    if(!samePage) return;
+    if(btns.some(function(b){ return b.getAttribute('aria-controls') === hash; })){
+      e.preventDefault();
+      history.replaceState(null, '', '#' + hash);
+      select(hash);
+      goToCatalog(true);
+    }
+  });
+})();
+</script>
+
+<script src="/assets/scroll-fx.js" defer></script>
+<script src="/assets/i18n.js" defer></script>
+<script src="/assets/whatsapp.js" defer></script>
+</body>
+</html>

@@ -1,44 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sardia.es/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sardia.es/servicios.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/servicios.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/servicios.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/servicios.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/servicios.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/servicios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/servicios.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sardia.es/nosotros.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/nosotros.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/nosotros.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/nosotros.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/nosotros.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/nosotros.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sardia.es/contacto.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/contacto.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/contacto.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/contacto.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/contacto.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/contacto.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sardia.es/faq.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/faq.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/faq.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/faq.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/faq.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/faq.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sardia.es/aviso-legal.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/aviso-legal.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/aviso-legal.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/aviso-legal.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/aviso-legal.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/aviso-legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/aviso-legal.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://sardia.es/privacidad.html</loc>
     <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/privacidad.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/ca/privacidad.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/privacidad.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://sardia.es/en/privacidad.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sardia.es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://sardia.es/ca/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sardia.es/en/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sardia.es/privacidad.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>

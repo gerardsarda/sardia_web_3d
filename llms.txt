@@ -2,7 +2,7 @@
 
 > Consultoría de datos e inteligencia artificial para empresas de cualquier tamaño. Ordenamos tus datos, conectamos las herramientas que ya usas y automatizamos lo que hoy se hace a mano. Domina las nuevas corrientes.
 
-SardIA es una consultoría fundada por Gerard Sardà Calull (Analista de Datos e IA), con base en el Camp de Tarragona (Cataluña, España). Trabaja en Tarragona, las Terres de l'Ebre y el resto de Cataluña, y también en remoto. Contacto: gerard@sardia.es
+SardIA es una consultoría fundada por Gerard Sardà Calull (Analista de Datos e IA), con base en Valls, en el Camp de Tarragona (Cataluña, España). Trabaja en Tarragona, las Terres de l'Ebre y el resto de Cataluña, y también en remoto. Contacto: gerard@sardia.es
 
 ## Servicios
 
@@ -15,6 +15,8 @@ SardIA es una consultoría fundada por Gerard Sardà Calull (Analista de Datos e
 - [Creación de páginas web con SEO y AEO](https://sardia.es/servicios.html#web): webs animadas a medida, codificadas a mano, preparadas para el SEO clásico y para el AEO de los buscadores de IA.
 
 ## Páginas
+
+La web está en castellano (https://sardia.es/), catalán (https://sardia.es/ca/) e inglés (https://sardia.es/en/).
 
 - [Inicio](https://sardia.es/): qué hace SardIA, cómo trabaja y preguntas frecuentes.
 - [Servicios](https://sardia.es/servicios.html): el recorrido (auditoría, implementación express, arquitectura y acompañamiento) y el catálogo completo.
