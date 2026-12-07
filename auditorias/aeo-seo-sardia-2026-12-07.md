@@ -52,7 +52,8 @@ La puntuación de cada eje es una valoración razonada sobre las mediciones de a
 
 - Evidencia: ningún bloque `Organization` tiene `sameAs`, y la web no enlaza a ningún perfil social o profesional.
 - Efecto: los modelos cruzan la web con fuentes externas (LinkedIn, Google Business Profile, Instagram) para confirmar que la entidad es real.
-- Arreglo: añadir `sameAs` con las URLs reales. Perfiles: `PENDIENTE_CONFIRMAR`.
+- Arreglo: añadir `sameAs` con las URLs reales.
+- Estado: **corregido en parte.** Añadido Instagram (https://www.instagram.com/sardia.360/) en index, contacto y nosotros, en los tres idiomas. Otros perfiles (LinkedIn, Google Business Profile): `PENDIENTE_CONFIRMAR`.
 - Esfuerzo: 10 minutos cuando tengas las URLs.
 
 ### 4. Medio — Valls no aparecía en la portada ni en llms.txt — **corregido**
